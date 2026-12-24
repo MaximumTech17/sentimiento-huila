@@ -5,3 +5,14 @@ __pycache__/
 venv/
 .DS_Store
 Thumbs.db
+.env
+*.env
+SPEC-*.md
+v4_outputs/
+ut_admision/
+gold_standard_blind_sample.xlsx
+sentiment_v4_checkpoint.json
+data_v4_jul_dic_2026.xlsx
+data_labeled_v4.csv
+run_sprint2_v4.py
+classify_sentiment_v4_batch.py

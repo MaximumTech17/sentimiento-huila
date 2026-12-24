@@ -1,5 +1,8 @@
 pandas
+numpy
+scipy
 google-genai
+pydantic
 matplotlib
 openpyxl
 scikit-learn
